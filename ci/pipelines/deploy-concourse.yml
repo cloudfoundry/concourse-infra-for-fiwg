@@ -525,6 +525,7 @@ jobs:
             - concourse-infra-for-fiwg/bosh-deploy-concourse/uaa-uses-internal-ip.yml
             - concourse-infra-for-fiwg/bosh-deploy-concourse/update-sections.yml
             - concourse-infra-for-fiwg/bosh-deploy-concourse/web-lb-extension.yml
+            - concourse-infra-for-fiwg/bosh-deploy-concourse/add-external-workers.yml
           releases:
             - bpm-bosh-release/release.tgz
             - concourse-bosh-release/release.tgz
